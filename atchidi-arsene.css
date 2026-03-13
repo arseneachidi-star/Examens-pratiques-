@@ -1,0 +1,47 @@
+nav{
+    nav{
+    display: inline-block; width: 400px;
+    border: 1px solid blanchedalmond;
+}
+}
+
+able{
+    border-collapse: collapse;
+    border-color: black;
+}
+td,th{
+    border: 1px solid black;
+}
+ section{
+
+}
+ 
+ h5 {
+    
+     
+background-color: red;
+
+
+ }
+ h4{
+ background-color: greenyellow;
+ .para3{border: 1px solid greenyellow;
+    width: 200px;
+
+ }
+ 
+ }
+
+ h3 {
+    background-color:blue ;
+
+ }
+ .para1{
+    border: 1px solid blue;
+    width: 200px;
+ }
+ .para2{
+    order: 1px solid black;
+    width: 200px;
+
+ }
